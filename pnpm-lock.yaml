@@ -76,7 +76,7 @@ importers:
         version: 13.0.2(react-native@0.86.0(@babel/core@7.29.16(supports-color@8.1.1))(@react-native/metro-config@0.86.2(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.17)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3)
       react-native-paper:
         specifier: ^5.15.3
-        version: 5.15.3(react-native-safe-area-context@5.7.0(react-native@0.86.0(@babel/core@7.29.16(supports-color@8.1.1))(@react-native/metro-config@0.86.2(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.17)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3))(react-native@0.86.0(@babel/core@7.29.16(supports-color@8.1.1))(@react-native/metro-config@0.86.2(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.17)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3)
+        version: 5.15.5(react-native-safe-area-context@5.7.0(react-native@0.86.0(@babel/core@7.29.16(supports-color@8.1.1))(@react-native/metro-config@0.86.2(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.17)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3))(react-native@0.86.0(@babel/core@7.29.16(supports-color@8.1.1))(@react-native/metro-config@0.86.2(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.17)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3)
       react-native-reanimated:
         specifier: ^4.5.0
         version: 4.5.0(react-native-worklets@0.10.0(@babel/core@7.29.16(supports-color@8.1.1))(@react-native/metro-config@0.86.2(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1))(react-native@0.86.0(@babel/core@7.29.16(supports-color@8.1.1))(@react-native/metro-config@0.86.2(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.17)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(react-native@0.86.0(@babel/core@7.29.16(supports-color@8.1.1))(@react-native/metro-config@0.86.2(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.17)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3)
@@ -3474,8 +3474,8 @@ packages:
       react: '*'
       react-native: '>=0.70.0'
 
-  react-native-paper@5.15.3:
-    resolution: {integrity: sha512-GEyNTmWElIZgnYw09AjjCNupRYzCmP79uAAyGSyCEUZz7KBz1wtJcC0wVUkozR1Rn3PK/td/9LlR6+F1hzmYvA==}
+  react-native-paper@5.15.5:
+    resolution: {integrity: sha512-rHVig7ywtjBnnOLgrTeYmmfSHhjv1fyrrgfNh2S9OT40ZJOLkpFPrnvmXpExNRl8aOFEw6BP0S2suzPHrcLa4g==}
     peerDependencies:
       react: '*'
       react-native: '*'
@@ -5231,7 +5231,7 @@ snapshots:
 
   '@react-native/babel-plugin-codegen@0.86.2(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@babel/traverse': 7.29.7(supports-color@8.1.1)
+      '@babel/traverse': 7.29.16(supports-color@8.1.1)
       '@react-native/codegen': 0.86.2(@babel/core@7.29.16(supports-color@8.1.1))
     transitivePeerDependencies:
       - '@babel/core'
@@ -5288,7 +5288,7 @@ snapshots:
   '@react-native/codegen@0.86.2(@babel/core@7.29.16(supports-color@8.1.1))':
     dependencies:
       '@babel/core': 7.29.16(supports-color@8.1.1)
-      '@babel/parser': 7.29.7
+      '@babel/parser': 7.29.15
       hermes-parser: 0.36.0
       invariant: 2.2.4
       nullthrows: 1.1.1
@@ -8184,7 +8184,7 @@ snapshots:
       react-native: 0.86.0(@babel/core@7.29.16(supports-color@8.1.1))(@react-native/metro-config@0.86.2(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.17)(react@19.2.3)(supports-color@8.1.1)
       react-native-animatable: 1.4.0
 
-  react-native-paper@5.15.3(react-native-safe-area-context@5.7.0(react-native@0.86.0(@babel/core@7.29.16(supports-color@8.1.1))(@react-native/metro-config@0.86.2(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.17)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3))(react-native@0.86.0(@babel/core@7.29.16(supports-color@8.1.1))(@react-native/metro-config@0.86.2(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.17)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3):
+  react-native-paper@5.15.5(react-native-safe-area-context@5.7.0(react-native@0.86.0(@babel/core@7.29.16(supports-color@8.1.1))(@react-native/metro-config@0.86.2(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.17)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3))(react-native@0.86.0(@babel/core@7.29.16(supports-color@8.1.1))(@react-native/metro-config@0.86.2(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.2.17)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3):
     dependencies:
       '@callstack/react-theme-provider': 3.0.9(react@19.2.3)
       color: 3.2.1
